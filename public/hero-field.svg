@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" role="img" aria-labelledby="t">
+  <title id="t">বাংলাদেশের ধানক্ষেত, নদী ও খড়ের ঘরের চিত্র (মৌলিক অঙ্কন)</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EAF1D9"/>
+      <stop offset="1" stop-color="#F5F7EF"/>
+    </linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9DB9C9"/>
+      <stop offset="1" stop-color="#C9DCE2"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="640" height="560" rx="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="640" height="560" fill="url(#sky)"/>
+    <circle cx="486" cy="118" r="54" fill="#D5EB59" opacity=".9"/>
+    <path d="M0 238 C120 206 220 220 330 210 C450 198 540 214 640 200 V300 H0Z" fill="#9EB98C"/>
+    <!-- distant tree line -->
+    <g fill="#4E7A55">
+      <path d="M0 240c20-26 40-26 58-6 14-22 36-24 52-4 18-18 40-16 54 4 22-20 44-18 60 2 16-14 34-14 48 2V262H0Z"/>
+      <path d="M380 226c16-22 36-22 52-4 18-20 40-18 56 0 16-16 36-14 50 2 18-14 40-12 56 4 14-10 30-10 46 2V256H380Z"/>
+    </g>
+    <!-- coconut palms -->
+    <g stroke="#2F5A3B" stroke-width="5" stroke-linecap="round" fill="none">
+      <path d="M118 250 C122 210 126 180 120 150"/>
+      <path d="M540 236 C536 200 532 176 540 146"/>
+    </g>
+    <g fill="#2F5A3B">
+      <path d="M120 150c-30-6-48 4-58 18 22-8 40-8 58-18Z"/><path d="M120 150c26-10 46-6 60 6-22-2-40-2-60-6Z"/>
+      <path d="M120 150c-12-18-30-24-48-22 18 6 32 12 48 22Z"/><path d="M120 150c10-20 28-28 46-26-18 6-32 14-46 26Z"/>
+      <path d="M540 146c-30-6-48 4-58 18 22-8 40-8 58-18Z"/><path d="M540 146c26-10 46-6 60 6-22-2-40-2-60-6Z"/>
+      <path d="M540 146c-12-18-30-24-48-22 18 6 32 12 48 22Z"/><path d="M540 146c10-20 28-28 46-26-18 6-32 14-46 26Z"/>
+    </g>
+    <!-- hut with thatched roof -->
+    <g>
+      <rect x="246" y="214" width="66" height="40" fill="#C9A77A"/>
+      <path d="M236 218 L279 184 L322 218Z" fill="#8C6A3C"/>
+      <rect x="272" y="230" width="14" height="24" fill="#5B4426"/>
+    </g>
+    <!-- river -->
+    <path d="M0 330 C150 300 260 336 380 318 C490 302 560 312 640 296 V346 C560 360 480 352 380 368 C260 388 140 352 0 384Z" fill="url(#river)"/>
+    <path d="M60 352 h70 M200 346 h50 M420 340 h80" stroke="#F5F7EF" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+    <!-- boat -->
+    <path d="M440 330 q36 14 72 0 l-8 10 q-28 8 -56 0Z" fill="#5B4426"/>
+    <path d="M476 330 v-26 l16 22Z" fill="#F5F7EF"/>
+    <!-- paddy terraces -->
+    <path d="M0 384 C140 352 260 388 380 368 C480 352 560 360 640 346 V430 H0Z" fill="#7FA35B"/>
+    <path d="M0 430 H640 V500 H0Z" fill="#5E8B45"/>
+    <path d="M0 500 H640 V560 H0Z" fill="#214C32"/>
+    <g stroke="#D5EB59" stroke-width="2.2" stroke-linecap="round" opacity=".75">
+      <path d="M20 452 v-14 M44 452 v-16 M68 452 v-12 M92 452 v-15 M116 452 v-13 M140 452 v-16 M164 452 v-12 M188 452 v-15 M212 452 v-13 M236 452 v-16 M260 452 v-12 M284 452 v-15 M308 452 v-13 M332 452 v-16 M356 452 v-12 M380 452 v-15 M404 452 v-13 M428 452 v-16 M452 452 v-12 M476 452 v-15 M500 452 v-13 M524 452 v-16 M548 452 v-12 M572 452 v-15 M596 452 v-13 M620 452 v-16"/>
+      <path d="M32 486 v-16 M60 486 v-18 M88 486 v-14 M116 486 v-17 M144 486 v-15 M172 486 v-18 M200 486 v-14 M228 486 v-17 M256 486 v-15 M284 486 v-18 M312 486 v-14 M340 486 v-17 M368 486 v-15 M396 486 v-18 M424 486 v-14 M452 486 v-17 M480 486 v-15 M508 486 v-18 M536 486 v-14 M564 486 v-17 M592 486 v-15 M620 486 v-18"/>
+    </g>
+    <!-- farmer silhouette with basket -->
+    <g fill="#12291D">
+      <circle cx="176" cy="398" r="9"/>
+      <path d="M166 410 h20 l4 34 h-28Z"/>
+      <path d="M168 444 l-4 26 h7 l5-24Z M184 444 l4 26 h-7 l-5-24Z"/>
+      <ellipse cx="176" cy="386" rx="20" ry="5" fill="#8C6A3C"/>
+      <path d="M186 414 l22 -4 l2 6 l-22 6Z"/>
+      <path d="M200 400 h30 l-5 16 h-20Z" fill="#A66312"/>
+    </g>
+  </g>
+</svg>
